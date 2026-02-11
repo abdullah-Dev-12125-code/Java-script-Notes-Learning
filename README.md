@@ -1,8 +1,8 @@
-# TypeScript Learning Journey 🚀
+# JavaScript Learning Journey 🚀
 
-This repository documents my journey of learning **TypeScript** step by step.
+This repository documents my journey of learning **JavaScript** step by step.
 
-It contains practice files, examples, experiments, and structured notes that may also help you if you're learning TypeScript.
+It contains practice files, examples, experiments, and structured notes that may also help you if you're learning JavaScript.
 
 The goal is simple:
 - Learn deeply
@@ -14,16 +14,16 @@ The goal is simple:
 
 ## 📚 What You'll Find Here
 
-- Basic TypeScript syntax
+- Basic JavaScript syntax
 - Variables and data types
-- Functions
+- Operators
 - Conditionals
 - Loops
+- Functions
 - Arrays
 - Objects
-- Interfaces
-- Classes
-- Type safety concepts
+- Switch statements
+- Ternary operators
 - Practice sessions
 - Experiment files
 
@@ -33,7 +33,7 @@ Each file represents a learning step and can be used as revision notes.
 
 ## 🎯 Purpose of This Repository
 
-- Track my TypeScript progress
+- Track my JavaScript progress
 - Practice clean coding
 - Build strong programming logic
 - Create notes that others can learn from
@@ -41,7 +41,7 @@ Each file represents a learning step and can be used as revision notes.
 
 ---
 
-## 🧠 How I Am Learning TypeScript
+## 🧠 How I Am Learning JavaScript
 
 My learning approach:
 
@@ -56,18 +56,20 @@ Learning by doing > Watching tutorials only.
 
 ---
 
-## 📊 TypeScript Learning Flow
+## 📊 JavaScript Learning Flow
 
 Below is the learning flow structure:
 
 ```mermaid
 flowchart TD
-    A[Start TypeScript] --> B[Learn Basic Types]
-    B --> C[Functions]
-    C --> D[Conditionals & Loops]
-    D --> E[Arrays & Objects]
-    E --> F[Interfaces]
-    F --> G[Classes]
-    G --> H[Advanced Types]
-    H --> I[Mini Projects]
-    I --> J[Real Projects]
+    A[Start JavaScript] --> B[Learn Basic Syntax]
+    B --> C[Variables & Data Types]
+    C --> D[Operators]
+    D --> E[Conditionals]
+    E --> F[Loops]
+    F --> G[Functions]
+    G --> H[Arrays & Objects]
+    H --> I[Advanced Concepts]
+    I --> J[Mini Projects]
+    J --> K[Real Projects]
+
